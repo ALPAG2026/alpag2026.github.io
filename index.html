@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#000000">
 <title>ALPAG Reservas — hospedagem por diária em Campos Novos, SC</title>
-<meta name="description" content="Imóveis completos no Centro de Campos Novos, SC, para você ou sua equipe. Mais barato que hotel e sem burocracia: diária direto com o anfitrião, sem taxa de plataforma. Nota fiscal para empresas. Superhost no Airbnb.">
+<meta name="description" content="Casa e estúdios completos no Centro de Campos Novos, SC. Diária direto com o anfitrião, sem taxa de plataforma. Nota fiscal para empresas.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='240 230 750 460'%3E%3Crect x='240' y='230' width='750' height='460' fill='%23000'/%3E%3Cg fill='%23fff'%3E%3Cpolygon points='252,675 540,242 606,345 577,390 540,330 340,630 420,630 391,675'/%3E%3Cpolygon points='642,345 713,242 975,675 840,675 811,630 891,630 713,330 671,390'/%3E%3Cpolygon points='420,675 624,373 812,675 575,675 632,596 645,618 638,630 727,630 624,456 482,675'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="canonical" href="https://alpagltda.com.br/">
-
+ 
 <!-- Pré-visualização ao compartilhar o link (WhatsApp, Facebook, Instagram) -->
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
@@ -18,7 +18,7 @@
 <meta property="og:url" content="https://alpagltda.com.br/">
 <meta property="og:image" content="https://alpagltda.com.br/fotos/casa-sala-cozinha.jpg">
 <meta name="twitter:card" content="summary_large_image">
-
+ 
 <!-- Dados estruturados: ajudam o Google a entender que isto é uma hospedagem -->
 <script type="application/ld+json">
 {
@@ -41,11 +41,36 @@
     "addressCountry": "BR"
   },
   "areaServed": "Campos Novos, SC",
+  "paymentAccepted": "Cartão de crédito, Pix, Dinheiro",
   "amenityFeature": [
     {"@type": "LocationFeatureSpecification", "name": "Wi-Fi", "value": true},
     {"@type": "LocationFeatureSpecification", "name": "Estacionamento gratuito", "value": true},
     {"@type": "LocationFeatureSpecification", "name": "Cozinha", "value": true},
     {"@type": "LocationFeatureSpecification", "name": "Check-in autônomo", "value": true}
+  ],
+  "containsPlace": [
+    {
+      "@type": "House",
+      "name": "Casa Planejada no Centro",
+      "url": "https://alpagltda.com.br/casa-centro",
+      "numberOfRooms": 2,
+      "occupancy": {"@type": "QuantitativeValue", "maxValue": 5},
+      "image": "https://alpagltda.com.br/fotos/casa-sala-cozinha.jpg"
+    },
+    {
+      "@type": "Accommodation",
+      "name": "Estúdio 01 no Centro",
+      "url": "https://alpagltda.com.br/estudio-01",
+      "occupancy": {"@type": "QuantitativeValue", "maxValue": 5},
+      "image": "https://alpagltda.com.br/fotos/estudio-01-sala.jpg"
+    },
+    {
+      "@type": "Accommodation",
+      "name": "Estúdio 02 no Centro",
+      "url": "https://alpagltda.com.br/estudio-02",
+      "occupancy": {"@type": "QuantitativeValue", "maxValue": 4},
+      "image": "https://alpagltda.com.br/fotos/estudio-02-quarto.jpg"
+    }
   ],
   "sameAs": ["https://www.airbnb.com.br/users/profile/1545907059866512621"]
 }
@@ -53,10 +78,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;800;900&display=swap" rel="stylesheet">
-
+ 
 <script>
 /* =====================================================================
    EDITE AQUI — é só isso que você precisa mudar no dia a dia
+   (Se mudar o WhatsApp ou o endereço, troque também no HTML abaixo:
+    procure por "5549998226818" e "Rua Tancredo Neves".)
    ===================================================================== */
 const CONFIG = {
   nome: "ALPAG Reservas",
@@ -66,9 +93,11 @@ const CONFIG = {
   airbnb: "https://www.airbnb.com.br/users/profile/1545907059866512621",   // seu perfil de anfitrião
   booking: "",                            // cole aqui o link da Booking (fica oculto se vazio)
 };
-
-// preco: coloque o valor da diária em R$ (ex.: 180). Se deixar null, o site mostra "Consulte valores".
+ 
+// preco: valor da diária em R$ (ex.: 180). Aparece como "a partir de R$ 180".
+//        Se deixar null, o site mostra "Consulte o valor pelo WhatsApp".
 // fotos: lista de imagens da galeria (a primeira é a de capa). Ficam na pasta "fotos", ao lado do index.html.
+// legendas: descrição curta de cada foto, na mesma ordem (ajuda o Google e leitores de tela).
 const IMOVEIS = [
   {
     nome: "Casa Planejada no Centro",
@@ -81,35 +110,38 @@ const IMOVEIS = [
     resumo: "Casa nova no coração de Campos Novos, com dois quartos, cozinha completa, garagem e fechadura eletrônica. Check-in totalmente autônomo: o código chega por mensagem antes da chegada.",
     itens: ["Cama de casal + cama de solteiro", "Cozinha completa", "Ar-condicionado", "Espaço de trabalho com mesa e luminária", "Garagem e portão eletrônico", "Smart TV e Wi-Fi de alta velocidade", "Secador e ferro de passar"],
     fotos: ["fotos/casa-sala-cozinha.jpg", "fotos/casa-balcao.jpg", "fotos/casa-quarto-casal.jpg", "fotos/casa-quarto-solteiro.jpg"],
+    legendas: ["Sala integrada com a cozinha", "Balcão da cozinha", "Quarto de casal", "Quarto de solteiro"],
   },
   {
     nome: "Estúdio 01 no Centro",
     pagina: "estudio-01",
     tipo: "Estúdio",
-    hospedes: 3,
-    quartos: "1 cama queen, 1 banheiro",
+    hospedes: 5,
+    quartos: "cama queen, sofá-cama e colchão extra, 1 banheiro",
     preco: null,
     airbnb: "https://www.airbnb.com.br/rooms/1745908216322106180",
-    resumo: "Estúdio elegante e bem localizado no Centro, com cama queen, cozinha e estacionamento no local. Uma boa escolha para quem viaja sozinho ou a dois.",
-    itens: ["Cama queen", "Cozinha equipada", "Wi-Fi", "TV", "Estacionamento gratuito"],
+    resumo: "Estúdio elegante e bem localizado no Centro, com cama queen, sofá-cama, colchão extra, cozinha e estacionamento no local. Recebe até 5 pessoas.",
+    itens: ["Cama queen", "Sofá-cama", "Colchão extra", "Cozinha equipada", "Wi-Fi", "TV", "Estacionamento gratuito"],
     fotos: ["fotos/estudio-01-mesa.jpg", "fotos/estudio-01-sala.jpg", "fotos/estudio-01-cozinha.jpg"], // sem fotos: deixe [] e aparece a logo no lugar
+    legendas: ["Mesa de refeições", "Sala do estúdio", "Cozinha do estúdio"],
   },
   {
     nome: "Estúdio 02 no Centro",
     pagina: "estudio-02",
     tipo: "Estúdio",
-    hospedes: 4,
+    hospedes: 4, // CONFIRMAR: a lista abaixo cita só 2 camas de solteiro
     quartos: "2 camas de solteiro, 1 banheiro",
     preco: null,
     airbnb: "https://www.airbnb.com.br/rooms/1545924111350423313",
     resumo: "Ambiente integrado, silencioso e bem iluminado, próximo ao Colégio Auxiliadora e à Avenida JK. Conveniência, padaria, supermercado e academia a menos de 200 m.",
     itens: ["2 camas de solteiro", "Cozinha com cafeteira e sanduicheira", "Espaço de trabalho exclusivo", "Wi-Fi de qualidade", "TV com diversos canais", "1 vaga de garagem", "Entrada independente"],
     fotos: ["fotos/estudio-02-quarto.jpg", "fotos/estudio-02-mesa.jpg", "fotos/estudio-02-entrada.jpg"],
+    legendas: ["Quarto com camas de solteiro", "Espaço de trabalho", "Entrada independente"],
   },
 ];
 /* ===================================================================== */
 </script>
-
+ 
 <style>
   :root {
     --black: #000000;
@@ -119,11 +151,11 @@ const IMOVEIS = [
     --ash: #141414;      /* superfícies elevadas */
     --font: "Montserrat", "Helvetica Neue", Arial, sans-serif;
   }
-
+ 
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-
+ 
   body {
     font-family: var(--font);
     color: var(--white);
@@ -135,15 +167,16 @@ const IMOVEIS = [
   img { display: block; max-width: 100%; }
   a { color: inherit; }
   a:focus-visible, button:focus-visible { outline: 3px solid var(--white); outline-offset: 4px; }
-
+  [hidden] { display: none !important; }
+ 
   .wrap { width: min(1180px, 100% - 2.5rem); margin-inline: auto; }
-
+ 
   h1, h2, h3 { font-weight: 900; line-height: 1; letter-spacing: -0.02em; }
   h2 { font-size: clamp(2.2rem, 5vw, 3.8rem); }
-
+ 
   /* A marca: montanhas da logo, sempre em SVG */
   .marca { fill: currentColor; }
-
+ 
   /* ---------- Cabeçalho ---------- */
   header {
     position: sticky; top: 0; z-index: 10;
@@ -160,7 +193,7 @@ const IMOVEIS = [
   nav a { text-decoration: none; margin-left: 1.75rem; font-weight: 500; font-size: .92rem; color: var(--smoke); }
   nav a:hover { color: var(--white); }
   @media (max-width: 760px) { nav a:not(.btn) { display: none; } }
-
+ 
   .btn {
     display: inline-block; padding: .95rem 1.5rem;
     background: var(--white); color: var(--black); text-decoration: none;
@@ -171,7 +204,7 @@ const IMOVEIS = [
   .btn.ghost { background: transparent; color: var(--white); clip-path: none; }
   .btn.ghost:hover { background: var(--white); color: var(--black); }
   header nav .btn { padding: .6rem 1.1rem; font-size: .85rem; }
-
+ 
   /* ---------- Herói ---------- */
   .hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--graphite); }
   .hero .wrap { position: relative; padding: clamp(4rem, 10vw, 8rem) 0 clamp(3rem, 7vw, 5rem); }
@@ -186,7 +219,7 @@ const IMOVEIS = [
   .hero h1 { font-size: clamp(2.9rem, 8.2vw, 6.6rem); max-width: 11ch; position: relative; }
   .hero-sub { margin-top: 1.75rem; max-width: 44ch; font-size: 1.15rem; color: var(--smoke); position: relative; }
   .hero-acoes { display: flex; gap: .9rem; flex-wrap: wrap; margin-top: 2.25rem; position: relative; }
-
+ 
   /* Os três motivos, cada um uma montanha */
   .motivos { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: clamp(3.5rem, 7vw, 5.5rem); border-top: 1px solid var(--graphite); position: relative; }
   .motivo { padding: 1.75rem 1.75rem 0 0; }
@@ -199,7 +232,7 @@ const IMOVEIS = [
     .motivo, .motivo + .motivo { padding: 1.5rem 0; border-left: 0; }
     .motivo + .motivo { border-top: 1px solid var(--graphite); }
   }
-
+ 
   /* Animação única: a montanha se desenha ao abrir a página */
   @media (prefers-reduced-motion: no-preference) {
     .hero-montanha polygon { fill-opacity: 0; stroke-dasharray: 2600; stroke-dashoffset: 2600;
@@ -209,7 +242,7 @@ const IMOVEIS = [
   }
   @keyframes desenhar { to { stroke-dashoffset: 0; } }
   @keyframes preencher { to { fill-opacity: 1; } }
-
+ 
   /* ---------- Dois públicos: preto e branco, como a logo ---------- */
   .publicos-sec { padding: clamp(3.5rem, 8vw, 6rem) 0; }
   .publicos { display: grid; grid-template-columns: 1.1fr 1fr; }
@@ -230,12 +263,12 @@ const IMOVEIS = [
     .publicos { grid-template-columns: 1fr; }
     .publico.pessoal { border-left: 1px solid var(--graphite); border-top: 0; }
   }
-
+ 
   /* ---------- Imóveis ---------- */
   section { padding: clamp(3.5rem, 8vw, 6rem) 0; }
   .cabeca { display: flex; justify-content: space-between; align-items: end; gap: 2rem; flex-wrap: wrap; }
   .intro { max-width: 50ch; color: var(--smoke); margin-top: 1rem; }
-
+ 
   .imovel {
     display: grid; grid-template-columns: 1.2fr 1fr; gap: clamp(1.75rem, 4vw, 3.5rem);
     align-items: center; margin-top: clamp(3rem, 6vw, 4.5rem);
@@ -281,7 +314,7 @@ const IMOVEIS = [
     -webkit-text-stroke: 2px var(--white); paint-order: stroke fill;
   }
   .imovel:nth-child(even) .galeria .num { left: auto; right: -.08em; }
-
+ 
   .imovel .meta { color: var(--smoke); font-weight: 500; font-size: .95rem; margin-bottom: .6rem; }
   .imovel h3 { font-size: clamp(1.9rem, 3.4vw, 2.6rem); }
   .imovel .resumo { margin-top: 1rem; color: var(--smoke); max-width: 46ch; }
@@ -293,6 +326,7 @@ const IMOVEIS = [
   }
   .preco { font-weight: 900; font-size: 2.2rem; line-height: 1.1; padding-top: 1.25rem; border-top: 1px solid var(--graphite); }
   .preco small { font-size: .95rem; color: var(--smoke); font-weight: 500; }
+  .preco .apartir { display: block; font-size: .95rem; color: var(--smoke); font-weight: 600; }
   .preco .consulte { display: block; font-weight: 800; font-size: 1.05rem; color: var(--white); }
   .preco .consulte + small { display: block; margin-top: .2rem; }
   .acoes { display: flex; gap: .75rem; align-items: center; margin-top: 1.5rem; flex-wrap: wrap; }
@@ -302,7 +336,7 @@ const IMOVEIS = [
     .imovel:nth-child(even) .galeria .num { right: auto; left: -.08em; }
   }
   @media (max-width: 480px) { .itens { grid-template-columns: 1fr; } }
-
+ 
   /* ---------- Faixa: sem taxa ---------- */
   .faixa { background: var(--white); color: var(--black); padding: clamp(2.5rem, 6vw, 4rem) 0; }
   .faixa .wrap { display: grid; grid-template-columns: auto 1fr; gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; }
@@ -310,7 +344,7 @@ const IMOVEIS = [
   .faixa h2 { font-size: clamp(1.6rem, 3.4vw, 2.5rem); }
   .faixa p { margin-top: .75rem; color: #4A4A4A; max-width: 48ch; }
   @media (max-width: 640px) { .faixa .wrap { grid-template-columns: 1fr; } }
-
+ 
   /* ---------- Como funciona (sequência real, por isso numerada) ---------- */
   #como-funciona { border-bottom: 1px solid var(--graphite); }
   .passos { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 3rem; counter-reset: passo; }
@@ -327,7 +361,7 @@ const IMOVEIS = [
     .passos { grid-template-columns: 1fr; }
     .passo, .passo + .passo { padding: 0; border-left: 0; }
   }
-
+ 
   /* ---------- Localização ---------- */
   .localizacao { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 5vw, 4rem); align-items: start; }
   .endereco { margin-top: 1rem; font-weight: 800; }
@@ -336,15 +370,15 @@ const IMOVEIS = [
   .perto li span:last-child { color: var(--smoke); font-weight: 600; }
   .mapa { width: 100%; aspect-ratio: 4/3; border: 1px solid var(--graphite); background: var(--ash); filter: grayscale(1) invert(.92) contrast(.9); }
   @media (max-width: 860px) { .localizacao { grid-template-columns: 1fr; } }
-
+ 
   /* ---------- Contato ---------- */
   .contato { border-top: 1px solid var(--graphite); text-align: center; position: relative; overflow: hidden; }
   .contato .marca-grande { width: 120px; margin: 0 auto 2rem; }
   .contato h2 { font-size: clamp(2.4rem, 6.5vw, 5rem); max-width: 14ch; margin-inline: auto; }
   .contato p { margin: 1.25rem auto 0; color: var(--smoke); max-width: 46ch; }
   .contato .btn { margin-top: 2.25rem; font-size: 1.05rem; padding: 1.1rem 2rem; }
-  .contato .numero { display: block; margin-top: 1rem; color: var(--smoke); font-weight: 600; letter-spacing: .02em; }
-
+  .contato .numero { display: block; margin-top: 1rem; color: var(--smoke); font-weight: 600; letter-spacing: .02em; text-decoration: none; }
+ 
   footer { padding: 2rem 0; color: var(--smoke); font-size: .88rem; border-top: 1px solid var(--graphite); }
   footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1.5rem; }
   footer a { color: var(--white); }
@@ -353,7 +387,7 @@ const IMOVEIS = [
   .titulo-link:hover { text-decoration: underline; text-underline-offset: 6px; }
   .ver-mais { margin-top: 1rem; font-weight: 700; font-size: .95rem; }
   .ver-mais a { text-underline-offset: 4px; }
-
+ 
   /* Botão flutuante do WhatsApp */
   .zap-flutuante {
     position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 20;
@@ -365,9 +399,9 @@ const IMOVEIS = [
   .zap-flutuante:hover svg { fill: var(--white); }
 </style>
 </head>
-
+ 
 <body>
-
+ 
 <!-- Desenho da montanha da logo, reaproveitado em vários pontos -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
@@ -378,25 +412,25 @@ const IMOVEIS = [
     </g>
   </defs>
 </svg>
-
+ 
 <header>
   <div class="wrap">
-    <a class="brand" href="#" aria-label="ALPAG Reservas, voltar ao início">
+    <a class="brand" href="/" aria-label="ALPAG Reservas, voltar ao início">
       <svg class="marca" viewBox="245 235 735 445" aria-hidden="true"><use href="#montanhas"/></svg>
       <span class="brand-texto"><b>ALPAG</b><small>RESERVAS</small></span>
     </a>
-    <nav>
+    <nav aria-label="Menu principal">
       <a href="#imoveis">Imóveis</a>
       <a href="/empresas">Para empresas</a>
       <a href="#como-funciona">Como funciona</a>
       <a href="#localizacao">Localização</a>
-      <a class="btn" data-zap>Falar no WhatsApp</a>
+      <a class="btn" href="https://wa.me/5549998226818" target="_blank" rel="noopener" data-zap>Falar no WhatsApp</a>
     </nav>
   </div>
 </header>
-
+ 
 <main>
-
+ 
   <div class="hero">
     <div class="wrap">
      <div class="hero-topo">
@@ -404,7 +438,7 @@ const IMOVEIS = [
       <h1>Mais barato que hotel. Menos burocrático também.</h1>
       <p class="hero-sub">Imóveis completos no Centro de Campos Novos. Escolha conforme a sua necessidade ou a da sua equipe. Você fala direto com o anfitrião, paga só a diária e entra com um código: sem recepção, sem fila e sem taxa de plataforma.</p>
       <div class="hero-acoes">
-        <a class="btn" data-zap data-msg="Olá! Quero saber o valor e a disponibilidade de uma diária.">Ver valor da diária</a>
+        <a class="btn" href="https://wa.me/5549998226818" target="_blank" rel="noopener" data-zap data-msg="Olá! Quero saber o valor e a disponibilidade de uma diária.">Ver valor da diária</a>
         <a class="btn ghost" href="#imoveis">Conhecer os imóveis</a>
       </div>
       </div>
@@ -416,7 +450,7 @@ const IMOVEIS = [
         </svg>
       </div>
      </div>
-
+ 
       <div class="motivos">
         <div class="motivo">
           <svg class="marca" viewBox="245 235 735 445" aria-hidden="true"><use href="#montanhas"/></svg>
@@ -436,7 +470,7 @@ const IMOVEIS = [
       </div>
     </div>
   </div>
-
+ 
   <div class="publicos-sec">
     <div class="wrap publicos">
       <div class="publico empresa" id="empresas">
@@ -449,7 +483,7 @@ const IMOVEIS = [
           <li>Check-in flexível, inclusive fora do horário comercial</li>
           <li>Roupa de cama, banho e itens de higiene inclusos</li>
         </ul>
-        <a class="btn" data-zap data-msg="Olá! Sou de uma empresa e quero um orçamento para hospedagem de colaboradores.">Pedir orçamento corporativo</a>
+        <a class="btn" href="https://wa.me/5549998226818" target="_blank" rel="noopener" data-zap data-msg="Olá! Sou de uma empresa e quero um orçamento para hospedagem de colaboradores.">Pedir orçamento corporativo</a>
         <p class="ver-mais"><a href="/empresas">Ver tudo sobre hospedagem para empresas</a></p>
       </div>
       <div class="publico pessoal">
@@ -463,11 +497,11 @@ const IMOVEIS = [
           <li>Wi-Fi e estacionamento em todos os imóveis</li>
           <li>Instruções de entrada enviadas pelo WhatsApp</li>
         </ul>
-        <a class="btn ghost" data-zap data-msg="Olá! Quero saber a disponibilidade para uma estadia.">Ver disponibilidade</a>
+        <a class="btn ghost" href="https://wa.me/5549998226818" target="_blank" rel="noopener" data-zap data-msg="Olá! Quero saber a disponibilidade para uma estadia.">Ver disponibilidade</a>
       </div>
     </div>
   </div>
-
+ 
   <section id="imoveis">
     <div class="wrap">
       <div class="cabeca">
@@ -477,9 +511,16 @@ const IMOVEIS = [
         </div>
       </div>
       <div id="lista-imoveis"></div>
+      <noscript>
+        <ul class="intro">
+          <li><a href="/casa-centro">Casa Planejada no Centro</a>: casa inteira, até 5 hóspedes, 2 quartos.</li>
+          <li><a href="/estudio-01">Estúdio 01 no Centro</a>: estúdio, até 5 hóspedes.</li>
+          <li><a href="/estudio-02">Estúdio 02 no Centro</a>: estúdio, até 4 hóspedes.</li>
+        </ul>
+      </noscript>
     </div>
   </section>
-
+ 
   <div class="faixa">
     <div class="wrap">
       <span class="grande" aria-hidden="true">0%</span>
@@ -489,7 +530,7 @@ const IMOVEIS = [
       </div>
     </div>
   </div>
-
+ 
   <section id="como-funciona">
     <div class="wrap">
       <h2>Como funciona a reserva</h2>
@@ -501,12 +542,12 @@ const IMOVEIS = [
       </div>
     </div>
   </section>
-
+ 
   <section id="localizacao">
     <div class="wrap localizacao">
       <div>
         <h2>Onde ficam</h2>
-        <p class="endereco" data-endereco></p>
+        <p class="endereco" data-endereco>Rua Tancredo Neves, Centro, Campos Novos - SC</p>
         <p class="intro">No Centro de Campos Novos, perto de todas as oportunidades e facilidades da cidade. Você resolve tudo a pé e, quando precisa sair, as rodovias estão a poucos minutos.</p>
         <ul class="perto">
           <li><span>Conveniência</span><span>30 m</span></li>
@@ -517,29 +558,29 @@ const IMOVEIS = [
           <li><span>Farmácia</span><span>200 m</span></li>
           <li><span>Acesso às BR-282 e BR-470</span><span>poucos min.</span></li>
         </ul>
-        <a class="btn ghost" data-maps target="_blank" rel="noopener">Abrir no Google Maps</a>
+        <a class="btn ghost" data-maps href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20Tancredo%20Neves%2C%20Centro%2C%20Campos%20Novos%20-%20SC" target="_blank" rel="noopener">Abrir no Google Maps</a>
       </div>
-      <iframe class="mapa" data-mapa title="Mapa da localização" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <iframe class="mapa" data-mapa src="https://www.google.com/maps?q=Rua%20Tancredo%20Neves%2C%20Centro%2C%20Campos%20Novos%20-%20SC&amp;z=16&amp;output=embed" title="Mapa da localização dos imóveis no Centro de Campos Novos" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
     </div>
   </section>
-
+ 
   <section class="contato" id="contato">
     <div class="wrap">
       <svg class="marca marca-grande" viewBox="245 235 735 445" aria-hidden="true"><use href="#montanhas"/></svg>
       <h2>Mande as datas. A gente manda o preço.</h2>
       <p>Diga quantas pessoas vão ficar e em quais dias. Respondemos pelo WhatsApp com o valor total e a forma de pagamento.</p>
-      <a class="btn" data-zap>RESERVAR PELO WHATSAPP</a>
-      <span class="numero" data-zap-numero></span>
+      <a class="btn" href="https://wa.me/5549998226818" target="_blank" rel="noopener" data-zap>RESERVAR PELO WHATSAPP</a>
+      <a class="numero" href="tel:+5549998226818" data-zap-numero>+55 (49) 99822-6818</a>
     </div>
   </section>
-
+ 
 </main>
-
+ 
 <footer>
   <div class="wrap">
-    <span><span data-nome></span>, <span data-cidade></span></span>
-    <span class="plataformas">Também estamos no <a data-airbnb target="_blank" rel="noopener">Airbnb</a><span data-booking-wrap> e na <a data-booking target="_blank" rel="noopener">Booking</a></span>.</span>
-    <span>© <span id="ano"></span></span>
+    <span><span data-nome>ALPAG Reservas</span>, <span data-cidade>Campos Novos, SC</span></span>
+    <span class="plataformas">Também estamos no <a data-airbnb href="https://www.airbnb.com.br/users/profile/1545907059866512621" target="_blank" rel="noopener">Airbnb</a><span data-booking-wrap hidden> e na <a data-booking target="_blank" rel="noopener">Booking</a></span>.</span>
+    <span>© <span id="ano">2026</span> ALPAG Reservas</span>
     <ul class="paginas">
       <li><a href="/casa-centro">Casa Planejada no Centro</a></li>
       <li><a href="/estudio-01">Estúdio 01 no Centro</a></li>
@@ -548,48 +589,53 @@ const IMOVEIS = [
     </ul>
   </div>
 </footer>
-
-<a class="zap-flutuante" data-zap aria-label="Falar no WhatsApp">
-  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6a2.6 2.6 0 0 0 1.7-1.2 2 2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg>
+ 
+<a class="zap-flutuante" href="https://wa.me/5549998226818" target="_blank" rel="noopener" data-zap aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6a2.6 2.6 0 0 0 1.7-1.2 2 2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg>
 </a>
-
+ 
 <script>
   // Monta o link do WhatsApp com mensagem pré-preenchida
   function linkZap(msg) {
     return "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(msg || "Olá! Vi o site e quero informações sobre hospedagem.");
   }
-
-  // Preenche nome, cidade e contatos em todos os lugares marcados
+ 
+  // Preenche nome, cidade e contatos (o HTML já traz os valores; aqui só mantém em dia com o CONFIG)
   document.querySelectorAll("[data-nome]").forEach(el => el.textContent = CONFIG.nome);
   document.querySelectorAll("[data-cidade]").forEach(el => el.textContent = CONFIG.cidade);
-  document.querySelector("[data-zap-numero]").textContent = "+" + CONFIG.whatsapp.replace(/^55(\d{2})(\d{5})(\d{4})$/, "55 ($1) $2-$3");
+  const numeroEl = document.querySelector("[data-zap-numero]");
+  numeroEl.textContent = "+" + CONFIG.whatsapp.replace(/^55(\d{2})(\d{5})(\d{4})$/, "55 ($1) $2-$3");
+  numeroEl.href = "tel:+" + CONFIG.whatsapp;
   document.getElementById("ano").textContent = new Date().getFullYear();
   document.querySelector("[data-endereco]").textContent = CONFIG.endereco;
   const enderecoUrl = encodeURIComponent(CONFIG.endereco);
   document.querySelector("[data-maps]").href = "https://www.google.com/maps/search/?api=1&query=" + enderecoUrl;
   document.querySelector("[data-mapa]").src = "https://www.google.com/maps?q=" + enderecoUrl + "&z=16&output=embed";
   document.querySelector("[data-airbnb]").href = CONFIG.airbnb;
-  if (CONFIG.booking) { document.querySelector("[data-booking]").href = CONFIG.booking; }
-  else { document.querySelector("[data-booking-wrap]").remove(); }
-
+  if (CONFIG.booking) {
+    document.querySelector("[data-booking]").href = CONFIG.booking;
+    document.querySelector("[data-booking-wrap]").hidden = false;
+  }
+ 
   // Gera um bloco para cada imóvel da lista
   const lista = document.getElementById("lista-imoveis");
   IMOVEIS.forEach((im, i) => {
+    const legenda = n => `${im.nome}: ${(im.legendas && im.legendas[n]) || "foto " + (n + 1)}`;
     const el = document.createElement("article");
     el.className = "imovel";
     el.innerHTML = `
       <div class="galeria">
         <div class="foto-principal">
           ${im.fotos.length
-            ? `<img src="${im.fotos[0]}" alt="${im.nome}, foto 1" loading="lazy">`
+            ? `<img src="${im.fotos[0]}" alt="${legenda(0)}" loading="${i === 0 ? "eager" : "lazy"}">`
             : `<div class="sem-foto"><svg class="marca" viewBox="245 235 735 445" aria-hidden="true"><use href="#montanhas"/></svg><span>Fotos em breve</span></div>`}
           ${im.fotos.length > 1 ? `
-            <span class="contador">1 / ${im.fotos.length}</span>
+            <span class="contador" aria-live="polite">1 / ${im.fotos.length}</span>
             <button class="seta ant" type="button" aria-label="Foto anterior">‹</button>
             <button class="seta prox" type="button" aria-label="Próxima foto">›</button>` : ""}
         </div>
         ${im.fotos.length > 1 ? `<div class="miniaturas">${im.fotos.map((f, n) =>
-          `<button type="button" aria-label="Ver foto ${n + 1}" aria-current="${n === 0}"><img src="${f}" alt="" loading="lazy"></button>`).join("")}</div>` : ""}
+          `<button type="button" aria-label="Ver foto ${n + 1}: ${legenda(n)}" aria-current="${n === 0}"><img src="${f}" alt="" loading="lazy"></button>`).join("")}</div>` : ""}
       </div>
       <div>
         <p class="meta">${im.tipo}, até ${im.hospedes} hóspedes, ${im.quartos}</p>
@@ -598,15 +644,15 @@ const IMOVEIS = [
         <p class="ver-mais"><a href="/${im.pagina}">Ver todas as fotos e detalhes</a></p>
         <ul class="itens">${im.itens.map(t => `<li>${t}</li>`).join("")}</ul>
         <p class="preco">${im.preco
-          ? `R$ ${im.preco} <small>por diária, sem taxa de plataforma</small>`
+          ? `<span class="apartir">a partir de</span>R$ ${im.preco} <small>por diária, sem taxa de plataforma</small>`
           : `<span class="consulte">Preço direto, sem taxa de plataforma</span><small>Consulte o valor da diária pelo WhatsApp</small>`}</p>
         <div class="acoes">
-          <a class="btn" data-zap data-msg="Olá! Quero reservar o ${im.nome}. Poderia me passar a disponibilidade?">Reservar pelo WhatsApp</a>
-          <a class="btn ghost" data-zap data-msg="Olá! Sou de uma empresa e quero um orçamento para o ${im.nome} em estadia longa.">Orçamento para empresa</a>
+          <a class="btn" data-zap data-msg="Olá! Quero reservar: ${im.nome}. Poderia me passar a disponibilidade?">Reservar pelo WhatsApp</a>
+          <a class="btn ghost" data-zap data-msg="Olá! Sou de uma empresa e quero um orçamento de estadia longa para: ${im.nome}.">Orçamento para empresa</a>
         </div>
       </div>`;
     lista.appendChild(el);
-
+ 
     // Galeria: setas, miniaturas e deslizar o dedo no celular
     if (im.fotos.length > 1) {
       const principal = el.querySelector(".foto-principal img");
@@ -616,7 +662,7 @@ const IMOVEIS = [
       const mostrar = n => {
         atual = (n + im.fotos.length) % im.fotos.length;
         principal.src = im.fotos[atual];
-        principal.alt = `${im.nome}, foto ${atual + 1}`;
+        principal.alt = legenda(atual);
         contador.textContent = `${atual + 1} / ${im.fotos.length}`;
         minis.forEach((b, k) => b.setAttribute("aria-current", k === atual));
       };
@@ -633,7 +679,7 @@ const IMOVEIS = [
       });
     }
   });
-
+ 
   // Ativa todos os botões de WhatsApp (inclusive os gerados acima)
   document.querySelectorAll("[data-zap]").forEach(a => {
     a.href = linkZap(a.dataset.msg);
@@ -641,6 +687,7 @@ const IMOVEIS = [
     a.rel = "noopener";
   });
 </script>
-
+ 
 </body>
 </html>
+ 
