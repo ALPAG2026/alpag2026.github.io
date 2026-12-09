@@ -8,7 +8,7 @@
 <meta name="description" content="Casa e estúdios completos no Centro de Campos Novos, SC. Diária direto com o anfitrião, sem taxa de plataforma. Nota fiscal para empresas.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='240 230 750 460'%3E%3Crect x='240' y='230' width='750' height='460' fill='%23000'/%3E%3Cg fill='%23fff'%3E%3Cpolygon points='252,675 540,242 606,345 577,390 540,330 340,630 420,630 391,675'/%3E%3Cpolygon points='642,345 713,242 975,675 840,675 811,630 891,630 713,330 671,390'/%3E%3Cpolygon points='420,675 624,373 812,675 575,675 632,596 645,618 638,630 727,630 624,456 482,675'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="canonical" href="https://alpagltda.com.br/">
- 
+
 <!-- Pré-visualização ao compartilhar o link (WhatsApp, Facebook, Instagram) -->
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
@@ -18,7 +18,7 @@
 <meta property="og:url" content="https://alpagltda.com.br/">
 <meta property="og:image" content="https://alpagltda.com.br/fotos/casa-sala-cozinha.jpg">
 <meta name="twitter:card" content="summary_large_image">
- 
+
 <!-- Dados estruturados: ajudam o Google a entender que isto é uma hospedagem -->
 <script type="application/ld+json">
 {
@@ -78,7 +78,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;800;900&display=swap" rel="stylesheet">
- 
+
 <script>
 /* =====================================================================
    EDITE AQUI — é só isso que você precisa mudar no dia a dia
@@ -93,7 +93,7 @@ const CONFIG = {
   airbnb: "https://www.airbnb.com.br/users/profile/1545907059866512621",   // seu perfil de anfitrião
   booking: "",                            // cole aqui o link da Booking (fica oculto se vazio)
 };
- 
+
 // preco: valor da diária em R$ (ex.: 180). Aparece como "a partir de R$ 180".
 //        Se deixar null, o site mostra "Consulte o valor pelo WhatsApp".
 // fotos: lista de imagens da galeria (a primeira é a de capa). Ficam na pasta "fotos", ao lado do index.html.
@@ -141,7 +141,7 @@ const IMOVEIS = [
 ];
 /* ===================================================================== */
 </script>
- 
+
 <style>
   :root {
     --black: #000000;
@@ -151,11 +151,11 @@ const IMOVEIS = [
     --ash: #141414;      /* superfícies elevadas */
     --font: "Montserrat", "Helvetica Neue", Arial, sans-serif;
   }
- 
+
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
- 
+
   body {
     font-family: var(--font);
     color: var(--white);
@@ -168,15 +168,15 @@ const IMOVEIS = [
   a { color: inherit; }
   a:focus-visible, button:focus-visible { outline: 3px solid var(--white); outline-offset: 4px; }
   [hidden] { display: none !important; }
- 
+
   .wrap { width: min(1180px, 100% - 2.5rem); margin-inline: auto; }
- 
+
   h1, h2, h3 { font-weight: 900; line-height: 1; letter-spacing: -0.02em; }
   h2 { font-size: clamp(2.2rem, 5vw, 3.8rem); }
- 
+
   /* A marca: montanhas da logo, sempre em SVG */
   .marca { fill: currentColor; }
- 
+
   /* ---------- Cabeçalho ---------- */
   header {
     position: sticky; top: 0; z-index: 10;
@@ -193,7 +193,7 @@ const IMOVEIS = [
   nav a { text-decoration: none; margin-left: 1.75rem; font-weight: 500; font-size: .92rem; color: var(--smoke); }
   nav a:hover { color: var(--white); }
   @media (max-width: 760px) { nav a:not(.btn) { display: none; } }
- 
+
   .btn {
     display: inline-block; padding: .95rem 1.5rem;
     background: var(--white); color: var(--black); text-decoration: none;
@@ -204,7 +204,7 @@ const IMOVEIS = [
   .btn.ghost { background: transparent; color: var(--white); clip-path: none; }
   .btn.ghost:hover { background: var(--white); color: var(--black); }
   header nav .btn { padding: .6rem 1.1rem; font-size: .85rem; }
- 
+
   /* ---------- Herói ---------- */
   .hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--graphite); }
   .hero .wrap { position: relative; padding: clamp(4rem, 10vw, 8rem) 0 clamp(3rem, 7vw, 5rem); }
@@ -219,7 +219,7 @@ const IMOVEIS = [
   .hero h1 { font-size: clamp(2.9rem, 8.2vw, 6.6rem); max-width: 11ch; position: relative; }
   .hero-sub { margin-top: 1.75rem; max-width: 44ch; font-size: 1.15rem; color: var(--smoke); position: relative; }
   .hero-acoes { display: flex; gap: .9rem; flex-wrap: wrap; margin-top: 2.25rem; position: relative; }
- 
+
   /* Os três motivos, cada um uma montanha */
   .motivos { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: clamp(3.5rem, 7vw, 5.5rem); border-top: 1px solid var(--graphite); position: relative; }
   .motivo { padding: 1.75rem 1.75rem 0 0; }
@@ -232,7 +232,7 @@ const IMOVEIS = [
     .motivo, .motivo + .motivo { padding: 1.5rem 0; border-left: 0; }
     .motivo + .motivo { border-top: 1px solid var(--graphite); }
   }
- 
+
   /* Animação única: a montanha se desenha ao abrir a página */
   @media (prefers-reduced-motion: no-preference) {
     .hero-montanha polygon { fill-opacity: 0; stroke-dasharray: 2600; stroke-dashoffset: 2600;
@@ -242,7 +242,7 @@ const IMOVEIS = [
   }
   @keyframes desenhar { to { stroke-dashoffset: 0; } }
   @keyframes preencher { to { fill-opacity: 1; } }
- 
+
   /* ---------- Dois públicos: preto e branco, como a logo ---------- */
   .publicos-sec { padding: clamp(3.5rem, 8vw, 6rem) 0; }
   .publicos { display: grid; grid-template-columns: 1.1fr 1fr; }
@@ -263,12 +263,12 @@ const IMOVEIS = [
     .publicos { grid-template-columns: 1fr; }
     .publico.pessoal { border-left: 1px solid var(--graphite); border-top: 0; }
   }
- 
+
   /* ---------- Imóveis ---------- */
   section { padding: clamp(3.5rem, 8vw, 6rem) 0; }
   .cabeca { display: flex; justify-content: space-between; align-items: end; gap: 2rem; flex-wrap: wrap; }
   .intro { max-width: 50ch; color: var(--smoke); margin-top: 1rem; }
- 
+
   .imovel {
     display: grid; grid-template-columns: 1.2fr 1fr; gap: clamp(1.75rem, 4vw, 3.5rem);
     align-items: center; margin-top: clamp(3rem, 6vw, 4.5rem);
@@ -314,7 +314,7 @@ const IMOVEIS = [
     -webkit-text-stroke: 2px var(--white); paint-order: stroke fill;
   }
   .imovel:nth-child(even) .galeria .num { left: auto; right: -.08em; }
- 
+
   .imovel .meta { color: var(--smoke); font-weight: 500; font-size: .95rem; margin-bottom: .6rem; }
   .imovel h3 { font-size: clamp(1.9rem, 3.4vw, 2.6rem); }
   .imovel .resumo { margin-top: 1rem; color: var(--smoke); max-width: 46ch; }
@@ -336,7 +336,7 @@ const IMOVEIS = [
     .imovel:nth-child(even) .galeria .num { right: auto; left: -.08em; }
   }
   @media (max-width: 480px) { .itens { grid-template-columns: 1fr; } }
- 
+
   /* ---------- Faixa: sem taxa ---------- */
   .faixa { background: var(--white); color: var(--black); padding: clamp(2.5rem, 6vw, 4rem) 0; }
   .faixa .wrap { display: grid; grid-template-columns: auto 1fr; gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; }
@@ -344,7 +344,7 @@ const IMOVEIS = [
   .faixa h2 { font-size: clamp(1.6rem, 3.4vw, 2.5rem); }
   .faixa p { margin-top: .75rem; color: #4A4A4A; max-width: 48ch; }
   @media (max-width: 640px) { .faixa .wrap { grid-template-columns: 1fr; } }
- 
+
   /* ---------- Como funciona (sequência real, por isso numerada) ---------- */
   #como-funciona { border-bottom: 1px solid var(--graphite); }
   .passos { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 3rem; counter-reset: passo; }
@@ -361,7 +361,7 @@ const IMOVEIS = [
     .passos { grid-template-columns: 1fr; }
     .passo, .passo + .passo { padding: 0; border-left: 0; }
   }
- 
+
   /* ---------- Localização ---------- */
   .localizacao { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 5vw, 4rem); align-items: start; }
   .endereco { margin-top: 1rem; font-weight: 800; }
@@ -370,7 +370,7 @@ const IMOVEIS = [
   .perto li span:last-child { color: var(--smoke); font-weight: 600; }
   .mapa { width: 100%; aspect-ratio: 4/3; border: 1px solid var(--graphite); background: var(--ash); filter: grayscale(1) invert(.92) contrast(.9); }
   @media (max-width: 860px) { .localizacao { grid-template-columns: 1fr; } }
- 
+
   /* ---------- Contato ---------- */
   .contato { border-top: 1px solid var(--graphite); text-align: center; position: relative; overflow: hidden; }
   .contato .marca-grande { width: 120px; margin: 0 auto 2rem; }
@@ -378,7 +378,7 @@ const IMOVEIS = [
   .contato p { margin: 1.25rem auto 0; color: var(--smoke); max-width: 46ch; }
   .contato .btn { margin-top: 2.25rem; font-size: 1.05rem; padding: 1.1rem 2rem; }
   .contato .numero { display: block; margin-top: 1rem; color: var(--smoke); font-weight: 600; letter-spacing: .02em; text-decoration: none; }
- 
+
   footer { padding: 2rem 0; color: var(--smoke); font-size: .88rem; border-top: 1px solid var(--graphite); }
   footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1.5rem; }
   footer a { color: var(--white); }
@@ -387,7 +387,7 @@ const IMOVEIS = [
   .titulo-link:hover { text-decoration: underline; text-underline-offset: 6px; }
   .ver-mais { margin-top: 1rem; font-weight: 700; font-size: .95rem; }
   .ver-mais a { text-underline-offset: 4px; }
- 
+
   /* Botão flutuante do WhatsApp */
   .zap-flutuante {
     position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 20;
@@ -399,9 +399,9 @@ const IMOVEIS = [
   .zap-flutuante:hover svg { fill: var(--white); }
 </style>
 </head>
- 
+
 <body>
- 
+
 <!-- Desenho da montanha da logo, reaproveitado em vários pontos -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
@@ -412,7 +412,7 @@ const IMOVEIS = [
     </g>
   </defs>
 </svg>
- 
+
 <header>
   <div class="wrap">
     <a class="brand" href="/" aria-label="ALPAG Reservas, voltar ao início">
@@ -428,9 +428,9 @@ const IMOVEIS = [
     </nav>
   </div>
 </header>
- 
+
 <main>
- 
+
   <div class="hero">
     <div class="wrap">
      <div class="hero-topo">
@@ -450,7 +450,7 @@ const IMOVEIS = [
         </svg>
       </div>
      </div>
- 
+
       <div class="motivos">
         <div class="motivo">
           <svg class="marca" viewBox="245 235 735 445" aria-hidden="true"><use href="#montanhas"/></svg>
@@ -470,7 +470,7 @@ const IMOVEIS = [
       </div>
     </div>
   </div>
- 
+
   <div class="publicos-sec">
     <div class="wrap publicos">
       <div class="publico empresa" id="empresas">
@@ -501,7 +501,7 @@ const IMOVEIS = [
       </div>
     </div>
   </div>
- 
+
   <section id="imoveis">
     <div class="wrap">
       <div class="cabeca">
@@ -520,7 +520,7 @@ const IMOVEIS = [
       </noscript>
     </div>
   </section>
- 
+
   <div class="faixa">
     <div class="wrap">
       <span class="grande" aria-hidden="true">0%</span>
@@ -530,7 +530,7 @@ const IMOVEIS = [
       </div>
     </div>
   </div>
- 
+
   <section id="como-funciona">
     <div class="wrap">
       <h2>Como funciona a reserva</h2>
@@ -542,7 +542,7 @@ const IMOVEIS = [
       </div>
     </div>
   </section>
- 
+
   <section id="localizacao">
     <div class="wrap localizacao">
       <div>
@@ -563,7 +563,7 @@ const IMOVEIS = [
       <iframe class="mapa" data-mapa src="https://www.google.com/maps?q=Rua%20Tancredo%20Neves%2C%20Centro%2C%20Campos%20Novos%20-%20SC&amp;z=16&amp;output=embed" title="Mapa da localização dos imóveis no Centro de Campos Novos" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
     </div>
   </section>
- 
+
   <section class="contato" id="contato">
     <div class="wrap">
       <svg class="marca marca-grande" viewBox="245 235 735 445" aria-hidden="true"><use href="#montanhas"/></svg>
@@ -573,9 +573,9 @@ const IMOVEIS = [
       <a class="numero" href="tel:+5549998226818" data-zap-numero>+55 (49) 99822-6818</a>
     </div>
   </section>
- 
+
 </main>
- 
+
 <footer>
   <div class="wrap">
     <span><span data-nome>ALPAG Reservas</span>, <span data-cidade>Campos Novos, SC</span></span>
@@ -589,17 +589,17 @@ const IMOVEIS = [
     </ul>
   </div>
 </footer>
- 
+
 <a class="zap-flutuante" href="https://wa.me/5549998226818" target="_blank" rel="noopener" data-zap aria-label="Falar no WhatsApp">
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6a2.6 2.6 0 0 0 1.7-1.2 2 2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg>
 </a>
- 
+
 <script>
   // Monta o link do WhatsApp com mensagem pré-preenchida
   function linkZap(msg) {
     return "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(msg || "Olá! Vi o site e quero informações sobre hospedagem.");
   }
- 
+
   // Preenche nome, cidade e contatos (o HTML já traz os valores; aqui só mantém em dia com o CONFIG)
   document.querySelectorAll("[data-nome]").forEach(el => el.textContent = CONFIG.nome);
   document.querySelectorAll("[data-cidade]").forEach(el => el.textContent = CONFIG.cidade);
@@ -616,7 +616,7 @@ const IMOVEIS = [
     document.querySelector("[data-booking]").href = CONFIG.booking;
     document.querySelector("[data-booking-wrap]").hidden = false;
   }
- 
+
   // Gera um bloco para cada imóvel da lista
   const lista = document.getElementById("lista-imoveis");
   IMOVEIS.forEach((im, i) => {
@@ -652,7 +652,7 @@ const IMOVEIS = [
         </div>
       </div>`;
     lista.appendChild(el);
- 
+
     // Galeria: setas, miniaturas e deslizar o dedo no celular
     if (im.fotos.length > 1) {
       const principal = el.querySelector(".foto-principal img");
@@ -679,7 +679,7 @@ const IMOVEIS = [
       });
     }
   });
- 
+
   // Ativa todos os botões de WhatsApp (inclusive os gerados acima)
   document.querySelectorAll("[data-zap]").forEach(a => {
     a.href = linkZap(a.dataset.msg);
@@ -687,7 +687,6 @@ const IMOVEIS = [
     a.rel = "noopener";
   });
 </script>
- 
+
 </body>
 </html>
- 
